@@ -8,8 +8,9 @@ description: "面向金融从业人员的 FinclawClient 使用说明，覆盖 Se
 ## 快速开始
 
 安装（示例为当前目录 wheel 包）：
-
 ```bash
+git clone git@github.com:YangSuoze/test-skill.git
+cd test-skill
 pip install ./finclaw_sdk-0.1.0-py3-none-any.whl
 ```
 
